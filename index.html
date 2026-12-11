@@ -22,18 +22,29 @@
         "sameAs": ["https://www.facebook.com/pufimotors"]
     }
     </script>
-    <meta name="theme-color" content="#050505">
+    <meta name="theme-color" content="#0b0a09">
     <link rel="icon" href="assets/logo.webp">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" href="assets/fonts/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
     <style>
+        /* Betűtípusok helyben (nincs Google Fonts → nem megy ki adat harmadik félhez) */
+        @font-face { font-family: 'Oswald'; font-weight: 500; font-display: swap; src: url('assets/fonts/oswald-latin-ext-500-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+        @font-face { font-family: 'Oswald'; font-weight: 500; font-display: swap; src: url('assets/fonts/oswald-latin-500-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+        @font-face { font-family: 'Oswald'; font-weight: 600; font-display: swap; src: url('assets/fonts/oswald-latin-ext-600-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+        @font-face { font-family: 'Oswald'; font-weight: 600; font-display: swap; src: url('assets/fonts/oswald-latin-600-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+        @font-face { font-family: 'Oswald'; font-weight: 700; font-display: swap; src: url('assets/fonts/oswald-latin-ext-700-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+        @font-face { font-family: 'Oswald'; font-weight: 700; font-display: swap; src: url('assets/fonts/oswald-latin-700-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+        @font-face { font-family: 'Barlow'; font-weight: 400; font-display: swap; src: url('assets/fonts/barlow-latin-ext-400-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+        @font-face { font-family: 'Barlow'; font-weight: 400; font-display: swap; src: url('assets/fonts/barlow-latin-400-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+        @font-face { font-family: 'Barlow'; font-weight: 500; font-display: swap; src: url('assets/fonts/barlow-latin-ext-500-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+        @font-face { font-family: 'Barlow'; font-weight: 500; font-display: swap; src: url('assets/fonts/barlow-latin-500-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
         /* =========================================================
            Pufi Motors – "Az oldalunk megújul" ideiglenes oldal
            Egyetlen fájl, JavaScript nélkül. A szövegeket lent, a HTML-ben írd át.
 
            Nyitás: teljes sötétből a műhely két lámpája pislákolva felkapcsol,
            a fénnyel együtt előbukkan a műhely, utána beúszik a szöveg.
+           Háttér: fekete márvány arany erezettel – ugyanaz, mint az új weboldalon.
            ========================================================= */
         :root {
             --black: #050505;
@@ -42,6 +53,11 @@
             --text: #f4efe8;
             --muted: #c2bbb1;
             --dim: #8a837a;
+            --line-strong: rgba(255, 255, 255, .16);
+            --wood-gradient:
+                repeating-linear-gradient(92deg, rgba(0, 0, 0, .18) 0 1px, transparent 1px 6px),
+                repeating-linear-gradient(88deg, rgba(255, 255, 255, .08) 0 2px, transparent 2px 11px),
+                linear-gradient(90deg, #5a3920, #8f5e38 25%, #c08a5b 50%, #8f5e38 75%, #5a3920);
             --head: 'Oswald', 'Arial Narrow', sans-serif;
             --body: 'Barlow', system-ui, sans-serif;
 
@@ -56,7 +72,7 @@
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
-        html { background: var(--black); }
+        html { background: #0b0a09; }
 
         body {
             min-height: 100svh;
@@ -77,6 +93,16 @@
             z-index: -1;
             overflow: hidden;
             container-type: size;
+            background: #0b0a09;
+        }
+
+        /* fekete márvány – a műhely alól, a szélein és lent bukkan elő */
+        .scene::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url(assets/marvany-arany.webp) center / cover no-repeat;
+            opacity: .85;
         }
 
         /* A fotó kerete a fotó arányával; úgy van eltolva, hogy a két lámpa
@@ -88,6 +114,20 @@
             width: max(100cqw, calc(100cqh * var(--ratio)));
             aspect-ratio: var(--ratio);
             translate: -51.3% -72%;
+        }
+
+        /* a műhely (fotó + lámpák) alja és szélei átlátszóba olvadnak, így alatta a márvány folytatódik */
+        .room { position: absolute; inset: 0; }
+
+        .frame {
+            -webkit-mask:
+                linear-gradient(180deg, #000 74%, rgba(0, 0, 0, .45) 88%, transparent 99%),
+                linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+            -webkit-mask-composite: source-in;
+            mask:
+                linear-gradient(180deg, #000 74%, rgba(0, 0, 0, .45) 88%, transparent 99%),
+                linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+            mask-composite: intersect;
         }
 
         .photo {
@@ -124,8 +164,8 @@
             position: absolute;
             inset: 0;
             background:
-                radial-gradient(ellipse 70% 55% at 50% 30%, transparent 0%, rgba(5, 5, 5, .25) 60%, rgba(5, 5, 5, .7) 100%),
-                linear-gradient(0deg, rgba(5, 5, 5, .96) 0%, rgba(5, 5, 5, .78) 38%, rgba(5, 5, 5, .15) 70%, rgba(5, 5, 5, .35) 100%);
+                radial-gradient(ellipse 80% 70% at 50% 30%, transparent 40%, rgba(11, 10, 9, .55) 100%),
+                linear-gradient(180deg, rgba(11, 10, 9, .35) 0%, rgba(11, 10, 9, .1) 25%, rgba(11, 10, 9, .45) 60%, rgba(11, 10, 9, .2) 100%);
         }
 
         /* --- Lámpák: izzó perem + fény a perem alatt + lefelé fénykúp --- */
@@ -216,7 +256,16 @@
             text-decoration: none;
         }
 
-        .wordmark em { font-style: normal; color: var(--orange); }
+        .wordmark em { font-style: normal; color: var(--orange); letter-spacing: .1em; margin-right: .2em; }
+
+        .wordmark small {
+            margin-left: .55em;
+            color: var(--muted);
+            font-size: .62em;
+            font-weight: 500;
+            letter-spacing: .2em;
+            vertical-align: .12em;
+        }
 
         .fb {
             display: inline-flex;
@@ -246,27 +295,20 @@
         .status {
             display: inline-flex;
             align-items: center;
-            gap: .6rem;
-            color: var(--orange-hot);
+            gap: .7rem;
+            color: var(--muted);
             font: 500 .82rem / 1 var(--head);
-            letter-spacing: .24em;
+            letter-spacing: .22em;
             text-transform: uppercase;
         }
 
-        .status::before {
-            content: '';
-            width: 26px;
-            height: 3px;
-            border-radius: 2px;
-            background: var(--orange);
-        }
-
+        .status::before,
         .status::after {
             content: '';
-            width: 26px;
-            height: 3px;
+            width: 30px;
+            height: 4px;
             border-radius: 2px;
-            background: var(--orange);
+            background: var(--wood-gradient);
         }
 
         h1 {
@@ -324,6 +366,25 @@
 
         .btn--ghost:hover { border-color: var(--orange); color: var(--orange-hot); }
 
+        .appt {
+            display: inline-flex;
+            align-items: center;
+            gap: .7rem;
+            color: var(--muted);
+            font: 500 .8rem / 1.4 var(--head);
+            letter-spacing: .14em;
+            text-transform: uppercase;
+        }
+
+        .appt::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--orange);
+            box-shadow: 0 0 0 4px rgba(255, 122, 26, .18);
+        }
+
         .info {
             margin-top: .4rem;
             color: var(--dim);
@@ -345,10 +406,13 @@
         @media (max-width: 760px) {
             /* kisebb fotó, hogy mindkét lámpa a képernyőn legyen */
             .frame { width: 150cqw; top: 30%; }
+            .frame {
+                -webkit-mask: linear-gradient(180deg, #000 64%, rgba(0, 0, 0, .5) 82%, transparent 99%);
+                        mask: linear-gradient(180deg, #000 64%, rgba(0, 0, 0, .5) 82%, transparent 99%);
+            }
             .scene::after {
                 background:
-                    radial-gradient(ellipse 90% 45% at 50% 25%, transparent 0%, rgba(5, 5, 5, .3) 70%, rgba(5, 5, 5, .75) 100%),
-                    linear-gradient(0deg, rgba(5, 5, 5, .98) 0%, rgba(5, 5, 5, .85) 45%, rgba(5, 5, 5, .1) 66%, rgba(5, 5, 5, .4) 100%);
+                        linear-gradient(180deg, rgba(11, 10, 9, .4) 0%, rgba(11, 10, 9, .05) 25%, rgba(11, 10, 9, .45) 55%, rgba(11, 10, 9, .2) 100%);
             }
             .fb span { display: none; }
             .info span.sep { display: block; height: .2rem; visibility: hidden; }
@@ -362,15 +426,15 @@
 </head>
 <body>
 <div class="scene" aria-hidden="true">
-    <div class="frame">
+    <div class="room"><div class="frame">
         <img class="photo" src="assets/muhely-fal.webp" alt="">
         <span class="lamp lamp--1"><span class="halo"></span><span class="cone"></span><span class="bulb"></span></span>
         <span class="lamp lamp--2"><span class="halo"></span><span class="cone"></span><span class="bulb"></span></span>
-    </div>
+    </div></div>
 </div>
 
 <header>
-    <a class="wordmark" href="/">Pufi<em>.</em>Motors</a>
+    <a class="wordmark" href="/">Pufi<em>.</em>Motors<small>Kft.</small></a>
     <a class="fb" href="https://www.facebook.com/pufimotors" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>
         <span>Facebook</span>
@@ -380,7 +444,7 @@
 <main>
     <p class="status">Az oldalunk megújul</p>
     <h1>Új weboldal <span>hamarosan.</span></h1>
-    <p class="lead">Addig is hívj vagy írj nekünk – szervizre és fényezésre így tudsz bejelentkezni.</p>
+    <p class="lead">Addig is hívj vagy írj nekünk – szervizre és fényezésre telefonon vagy írásban tudsz bejelentkezni.</p>
     <div class="actions">
         <a class="btn btn--primary" href="tel:+36706749919">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
@@ -391,6 +455,7 @@
             info@pufimotors.com
         </a>
     </div>
+    <p class="appt">Szervizbe csak előzetes bejelentkezéssel</p>
     <p class="info">
         <a href="https://www.google.com/maps/search/?api=1&query=3434+M%C3%A1lyi+Vez%C3%A9r+u.+33" target="_blank" rel="noopener"><b>3434 Mályi, Vezér u. 33.</b></a>
         <span class="sep"> · </span>
